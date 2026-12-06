@@ -1,0 +1,20 @@
+# Arduino IDE / PlatformIO build artifacts
+build/
+.pio/
+*.bin
+*.elf
+*.map
+*.hex
+
+# CAD temporary & backup files
+*.bak
+*.tmp
+*.FCStd1
+*.step.bak
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp

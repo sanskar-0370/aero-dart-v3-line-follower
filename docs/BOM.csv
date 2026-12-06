@@ -1,0 +1,12 @@
+Component,Quantity,Unit Price (INR),Total Price (INR),Chassis Mounting Zone,Notes
+ESP32 Development Board,1,Inventory,0,Narrow Central Spine (Y = 6.4-11.5 cm),3.3V dual-core MCU (2.8 x 5.1 cm)
+QTR-8RC Line Following Reflectance IR Sensor Array,1,323,323,Front Crescent Crown (Y = 13.25-15.0 cm),8-channel IR array (7.5 x 1.3 cm)
+N20 6V 600 RPM Micro Metal Gear Motor,2,215,430,Left & Right Motor Wings (Y = 1.5-4.0 cm),High-speed D-shaft micro gearmotors
+TB6612FNG Dual Motor Driver,1,149,149,Angled Driver Shield Center (Y = 4.0-6.4 cm),MOSFET H-Bridge (2.0 x 2.0 cm)
+N20 Metal Gear Motor Mounting Bracket,2,15,30,Left & Right Motor Wings,Secures N20 gearboxes to chassis
+High Traction N20 Wheels (D-Shaft Compatible),2,349,698,Rear Axle,High-grip tires for cornering
+CNHL MiniStar 350mAh 7.4V 2S 70C LiPo Battery with JST,1,666,666,Rear Battery Tab (Y = 0.0-2.2 cm),7.4V nominal / 8.4V charged (4.4 x 2.0 cm)
+Ultra-Small DC-DC 5V 3A BEC Buck Step-Down Module (4R7),1,79,79,Angled Shield Left Flank,Steps 7.4V LiPo down to regulated 5.0V
+3mm SS12D00G3 3-Pin Toggle Switch,1,4,4,Angled Shield Right Flank,Main positive-rail power cutoff switch
+Female JST Connector,1,Inventory,0,Rear Power Harness,Mates with battery Red 2-pin JST plug
+M2/M3 Screws & Silicone Hookup Wires,Set,Inventory,0,Throughout Chassis,Mounting & point-to-point wiring

@@ -1,6 +1,6 @@
 # 3D-Printed Chassis Files (Aero-Dart V3)
 
-- `aero_dart_v3_chassis.stl` (ready-to-slice mesh)
+- `aero_dart_v3_full_assembly.stl` (ready-to-slice mesh)
 
 ## Recommended Print Settings
 - **Material:** PLA+ or PETG

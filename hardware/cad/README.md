@@ -1,8 +1,6 @@
 # 3D-Printed Chassis Files (Aero-Dart V3)
 
-Place your 3D-printable chassis files here before pushing to GitHub:
 - `aero_dart_v3_chassis.stl` (ready-to-slice mesh)
-- `aero_dart_v3_chassis.step` (editable CAD assembly)
 
 ## Recommended Print Settings
 - **Material:** PLA+ or PETG
